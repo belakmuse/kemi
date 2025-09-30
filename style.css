@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Aston Script' ;
+    src: url(fonts/Aston\ Script.ttf) format(truetype);
+}
+
+body
+{
+    font-family: 'Aston Script', sans-serif;
+}
